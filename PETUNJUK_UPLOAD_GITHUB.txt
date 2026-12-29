@@ -1,0 +1,9 @@
+MY-Referral V5.0 - DEE SMART REMINDER | GitHub Pages PWA
+
+UPLOAD: Ekstrak ZIP, lalu upload seluruh isi folder ini ke ROOT repository GitHub (bukan folder bertingkat).
+Pastikan index.html, manifest.json, service-worker.js, dan folder icons berada pada level yang sama.
+Aktifkan GitHub Pages melalui Settings > Pages. Buka situs menggunakan HTTPS.
+
+Ikon aplikasi: icons/icon-192.png dan icons/icon-512.png. Splash screen aplikasi sudah tertanam di index.html.
+Data aplikasi disimpan lokal di browser perangkat. Service Worker menyediakan app shell offline setelah kunjungan online pertama.
+Catatan: alarm browser tidak dijamin berbunyi ketika aplikasi ditutup atau sistem Android membatasi aktivitas latar belakang.

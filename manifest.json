@@ -1,26 +1,24 @@
 {
   "name": "MY-Referral V5.0 - DEE SMART REMINDER",
   "short_name": "MY-Referral",
-  "description": "Pencatatan penawaran, follow up, referral, dan pengingat laporan harian.",
-  "lang": "id-ID",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#f4fff0",
+  "background_color": "#eaf5ed",
   "theme_color": "#0756a5",
+  "description": "Aplikasi MY-Referral dengan pengingat laporan harian.",
   "icons": [
     {
-      "src": "icons/icon-192.png",
+      "src": "./icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icons/icon-512.png",
+      "src": "./icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }
