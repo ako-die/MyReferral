@@ -1,9 +1,16 @@
-MY-Referral V5.0 - DEE SMART REMINDER | GitHub Pages PWA
+MY-Referral V5.0 - Paket GitHub Pages TANPA PWA
 
-UPLOAD: Ekstrak ZIP, lalu upload seluruh isi folder ini ke ROOT repository GitHub (bukan folder bertingkat).
-Pastikan index.html, manifest.json, service-worker.js, dan folder icons berada pada level yang sama.
-Aktifkan GitHub Pages melalui Settings > Pages. Buka situs menggunakan HTTPS.
+ISI PAKET
+- index.html : halaman utama yang dibuka GitHub Pages
+- MY_Referral_V5_0_DEE_SMART_REMINDER.html : salinan aplikasi
+- icons/icon-192.png dan icon-512.png : ikon tab/pintasan browser
 
-Ikon aplikasi: icons/icon-192.png dan icons/icon-512.png. Splash screen aplikasi sudah tertanam di index.html.
-Data aplikasi disimpan lokal di browser perangkat. Service Worker menyediakan app shell offline setelah kunjungan online pertama.
-Catatan: alarm browser tidak dijamin berbunyi ketika aplikasi ditutup atau sistem Android membatasi aktivitas latar belakang.
+CARA UPLOAD
+1. Ekstrak ZIP ini.
+2. Upload index.html dan folder icons ke ROOT repository GitHub (boleh juga upload file HTML salinan).
+3. Aktifkan GitHub Pages dari Settings > Pages.
+4. Buka URL GitHub Pages dengan Chrome.
+5. Untuk membuat pintasan, pilih menu Chrome (titik tiga) > Tambahkan ke layar utama / Buat pintasan.
+
+CATATAN
+Paket ini sengaja TIDAK memakai manifest.json dan service-worker.js, sehingga bukan PWA dan tidak menawarkan instalasi aplikasi mandiri. Pintasan akan membuka halaman melalui Chrome. Splash screen aplikasi tetap berada di dalam HTML.
