@@ -1,0 +1,27 @@
+MY-Referral V5.1 — JSON DATA TRANSFER
+
+Upload seluruh isi paket ini ke ROOT repository GitHub Pages (branch main / root), timpa file lama:
+- index.html
+- manifest.json
+- service-worker.js
+- icons/icon-192.png
+- icons/icon-512.png
+- MY_Referral_V5_1_JSON_DATA_TRANSFER.html (salinan arsip, opsional)
+
+ALUR PETUGAS:
+1. Buka menu Petugas.
+2. Pilih “Kirim File JSON via WhatsApp”.
+3. Pilih WhatsApp dan kirim file JSON kepada Pejabat. Jika menu berbagi file tidak tersedia, file JSON diunduh dan dapat dilampirkan manual.
+
+ALUR PEJABAT:
+1. Buka Dashboard Pejabat.
+2. Pilih “Impor File JSON Petugas”.
+3. Pilih file JSON yang diterima melalui WhatsApp.
+4. Tekan “Impor Data JSON”.
+
+PENCEGAHAN DUPLIKASI:
+- Data penawaran/referral dengan nomor yang sudah ada dilewati.
+- Follow up dicek berdasarkan kombinasi nomor, tanggal, status, penjelasan, dan petugas.
+- Data lokal yang sudah ada tidak dihapus.
+
+Catatan: Penyimpanan tetap lokal pada perangkat masing-masing. Pengiriman WhatsApp mengirim salinan file; data baru masuk ke perangkat Pejabat setelah file diimpor. Lakukan uji coba dengan beberapa data contoh sebelum pemakaian operasional.
